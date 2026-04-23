@@ -1,0 +1,9 @@
+===== MODEL RESULTS =====
+
+Input : राम किताब पढ्छ
+Output: राम/NP किताब/NP पढ्छ/VB
+
+Input : सीता खाना खान्छ
+Output: सीता/NP खाना/NP खान्छ/VB
+
+Accuracy: 1.0
